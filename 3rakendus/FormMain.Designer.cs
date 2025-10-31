@@ -47,7 +47,7 @@
             btnOpenForm3.Name = "btnOpenForm3";
             btnOpenForm3.Size = new Size(120, 40);
             btnOpenForm3.TabIndex = 2;
-            btnOpenForm3.Text = "Ava Form 3";
+            btnOpenForm3.Text = "Ava MatchingGame";
             btnOpenForm3.Click += btnOpenForm3_Click;
             // 
             // FormMain

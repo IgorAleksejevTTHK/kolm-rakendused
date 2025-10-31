@@ -1,4 +1,4 @@
-namespace Tund7;
+﻿namespace Tund7;
 
 static class Program
 {
